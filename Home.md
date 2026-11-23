@@ -1,1 +1,1 @@
-Welcome to the toystory2_modmanager wiki!
+Anyone knows how to delete this useless automatically generated wiki page ???
