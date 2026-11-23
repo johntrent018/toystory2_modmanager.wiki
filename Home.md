@@ -1,1 +1,0 @@
-Anyone knows how to delete this useless automatically generated wiki page ???
