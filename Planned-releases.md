@@ -26,6 +26,7 @@ This list may change any time so don't take it for absolute granted even tough t
 ## 2.0.0
 
 * Complete visual overhaul using CustomTkinter;
+* Support of multiple game instances and assets instances to be able for example (for those who wish it) to work on NGN files that aren't on the same folder as the game's executable;
 * Support for the remaining NGN file : the level selection screen;
 * Special Lenny Editor and Credits editor features to modify respectively the movie viewer and credits easier;
 
