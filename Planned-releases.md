@@ -29,4 +29,7 @@ This list may change any time so don't take it for absolute granted even tough t
 * Support for the logic data files (.dat, .raw, .bin) ;
 * Support for characters 3D models with their animations (I really hope) ;
 
+## 2.3.0
+
+* Support for the levels 3D models (geometries).
 
