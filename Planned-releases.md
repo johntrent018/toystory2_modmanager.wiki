@@ -3,10 +3,18 @@ This list may change any time so don't take it for absolute granted even tough t
 
 ## 1.7.0
 
-* Added SFX to the editable resources (with language recognition of characters' lines to display the associated localized text line);
+* Added SFX to the editable resources (with language recognition of characters' lines to display the associated localized text);
 * Reorganized the music sub-tab to match the SFX section and integrated an audio player;
 * Added in-game text to the editable resources;
-* Added the save screen to the screens sub-tab;
+* Added the following screens to the screens sub-tab:
+  * title screen
+  * main menu
+  * marketing warning
+  * esrb warning
+  * save screen (Slinky Dog)
+  * level exit screen (Hamm)
+  * Game Over
+  * Credits
 * Simplified the help and tutorial tab;
 
 ## 1.8.0
@@ -18,16 +26,8 @@ This list may change any time so don't take it for absolute granted even tough t
 ## 2.0.0
 
 * Complete visual overhaul using CustomTkinter;
-* Support for the rest of the NGN files / screens : 
-  * starting screen
-  * main menu
-  * marketing warning
-  * esrb warning
-  * level selection screen
-  * movie viewer
-  * level exit screen (Hamm)
-  * Game Over
-  * Credits
+* Support for the remaining NGN file : the level selection screen;
+* Special Lenny Editor and Credits editor features to modify respectively the movie viewer and credits easier;
 
 ## 2.1.0
 
