@@ -18,7 +18,16 @@ This list may change any time so don't take it for absolute granted even tough t
 ## 2.0.0
 
 * Complete visual overhaul using CustomTkinter;
-* Support for the rest of the NGN files (level selection screen and movie viewer);
+* Support for the rest of the NGN files / screens : 
+  * starting screen
+  * main menu
+  * marketing warning
+  * esrb warning
+  * level selection screen
+  * movie viewer
+  * level exit screen (Hamm)
+  * Game Over
+  * Credits
 
 ## 2.1.0
 
