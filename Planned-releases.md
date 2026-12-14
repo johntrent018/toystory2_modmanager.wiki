@@ -3,7 +3,7 @@ This list may change any time so don't take it for absolute granted even tough t
 
 ## 1.7.0
 
-* Added SFX to the editable resources;
+* Added SFX to the editable resources (with language recognition of characters' lines to display the associated localized text line);
 * Reorganized the music sub-tab to match the SFX section and integrated an audio player;
 * Added in-game text to the editable resources;
 * Added the save screen to the screens sub-tab;
