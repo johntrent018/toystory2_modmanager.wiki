@@ -1,45 +1,61 @@
-This is the list of all planned releases and their content to come in the future. No date available, it'll be out when it'll be ready.
-This list may change any time so don't take it for absolute granted even tough the main direction of the project stays the same.
+![Banner of the project depicting the project's logo in the Toy Story 2 style in front of Andy's bedroom wallpaper (white clouds on skyblue background) from the movies](assets/ts2_modmanager_githubbanner.webp)
+
+This document lists planned releases and their content. There are no release dates. I publish a release when it is ready.
+This list can change at any time, but the main project goal stays the same. Thank you for using the Mod Manager.
+
+<a href="https://github.com/johntrent018/toystory2_modmanager/releases">
+  <img src="https://img.shields.io/badge/Latest release-1.6.1-darkgreen" height="25" alt="Latest release">
+</a>
+
+<img src="https://img.shields.io/badge/Next release date-When it's ready-purple" height="25" alt="Release date">
 
 ## 1.7.0
 
-* Added SFX to the editable resources (with language recognition of characters' lines to display the associated localized text);
-* Reorganized the music sub-tab to match the SFX section and integrated an audio player;
-* Added in-game text to the editable resources;
-* Added the following screens to the screens sub-tab:
-  * title screen
-  * main menu
-  * marketing warning
-  * esrb warning
-  * save screen (Slinky Dog)
-  * level exit screen (Hamm)
-  * Game Over
-  * Credits
-* Simplified the help and tutorial tab;
+* Add sound effects (SFX) to the editable resources.
+	* The system detects the language of character lines and shows the correct translated text.
+* Reorganize the music sub-tab to match the SFX section.
+* Add an audio player to the music sub-tab.
+* Add in-game text to the editable resources.
+* Add these screens to the screens sub-tab:
+	* Title screen
+	* Main menu
+	* Marketing warning
+	* ESRB warning
+	* Save screen (Slinky Dog)
+	* Level exit screen (Hamm)
+	* Game Over
+	* Credits
+* Simplify the help and tutorial tab.
 
 ## 1.8.0
 
-* Full support for partial modification of levels NGN files, allowing mod archives to be kept smaller by including only the modified portions of those files (currently limited to textures). This is particularly useful for mods that need to make changes to a large number of in-game levels;
-* Linked to the previous point : implementation of a conflict manager to allow multiple mods to be enabled at the same times;
-* Support for the area portals + shape links data inside the levels NGN files;
+* Add full support for partial changes to level NGN files (textures only).
+  * This keeps mod archives smaller because they include only the changed parts.
+  * This helps mods that change many levels.
+* Add a conflict manager so users can enable multiple mods at the same time.
+* Add support for area portals and shape links data in level NGN files.
+
 
 ## 2.0.0
 
-* Complete visual overhaul using CustomTkinter;
-* Support of multiple game instances and assets instances to be able for example (for those who wish it) to work on NGN files that aren't on the same folder as the game's executable;
-* Support for the remaining NGN file : the level selection screen;
-* Special Lenny Editor and Credits editor features to modify respectively the movie viewer and credits easier;
+* Redesign the user interface with CustomTkinter.
+* Add support for multiple game instances and asset instances.
+  * Users can edit NGN files that are not in the same folder as the game executable.
+* Add support for the last NGN file (the level selection screen).
+* Add a Lenny Editor to edit the movie viewer more easily.
+* Add a Credits Editor to edit the credits more easily.
 
 ## 2.1.0
 
-* Implementation of sub-mods : one mod will be able to contain multiple variants : this will allow to gather under one mod multiple mods, especially useful for mods like "Blue Buzz", "Yellow Buzz", "Red Buzz", etc... to be gathered together under one single mod. The system will also automatically detect which sub-mods can be enabled together but as a mod creator you'll be able to not allow multiple sub-mods to be enabled at the same time.
+* Add sub-mods so one mod can contain multiple variants (for example, "Blue Buzz", "Yellow Buzz", and "Red Buzz").
+* Detect which sub-mods can run at the same time.
+* Allow mod creators to block multiple sub-mods from running at the same time.
 
 ## 2.2.0
 
-* Support for the logic data files (.dat, .raw, .bin) ;
-* Support for characters 3D models with their animations (I really hope) ;
+* Add support for logic data files (.dat, .raw, and .bin).
+* Add support for character 3D models and their animations (planned goal).
 
 ## 2.3.0
 
-* Support for the levels 3D models (geometries).
-
+* Add support for level 3D models (geometries).
