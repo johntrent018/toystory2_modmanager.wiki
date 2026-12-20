@@ -1,9 +1,8 @@
 ![Banner of the project depicting the project's logo in the Toy Story 2 style in front of Andy's bedroom wallpaper (white clouds on skyblue background) from the movies](assets/ts2_modmanager_githubbanner.webp)
 
-This document lists planned releases and their content. There are no release dates. I publish a release when it is ready.
-This list can change at any time, but the main project goal stays the same. Thank you for using the Mod Manager.
+This document lists planned releases and their content. This list can change at any time according to priorities, but the main project goal stays the same. Thank you for using the Mod Manager.
 
-<a href="https://github.com/johntrent018/toystory2_modmanager/releases">
+<a href="https://github.com/johntrent018/toystory2_modmanager/releases" target="_blank">
   <img src="https://img.shields.io/badge/Latest release-1.6.1-darkgreen" height="25" alt="Latest release">
 </a>
 
